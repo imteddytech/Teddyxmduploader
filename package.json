@@ -1,0 +1,12 @@
+{
+  "name": "teddy-zip-merger",
+  "version": "1.0.1",
+  "private": true,
+  "description": "TEDDY ZIP MERGER \u2014 GitHub ZIP extraction and repository publishing tool",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

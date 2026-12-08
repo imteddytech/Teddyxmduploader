@@ -1,0 +1,16 @@
+{
+  "name": "TEDDY ZIP MERGER",
+  "description": "TEDDY ZIP MERGER \u2014 powered by Teddy Tech",
+  "repository": "https://github.com/",
+  "keywords": [
+    "teddy-tech",
+    "zip-merger",
+    "github"
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
