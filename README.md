@@ -1,2 +1,0 @@
-# Teddyxmduploader
-Uploaded using Teddyxcloud
